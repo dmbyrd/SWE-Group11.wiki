@@ -3,10 +3,10 @@
 ### Requirement Analysis
 * **Introduction**
     * Primary: Kenny Clark
-    * Reviewer: Dale Bruaer
+    * Reviewer: Dale Brauer
 * **Functional Requirements**
     * Primary: Bobby Fink
-    * Reviewer: Dale Bruaer
+    * Reviewer: Dale Brauer
 * **NonFunctional Requirements**
     * **Product Requirements**
         * Primary: Kenny Clark
@@ -17,6 +17,21 @@
     * **External Requirements**
         * Primary: Gaofei Zhao
         * Reviewer: Xiang Li
+* **Use Cases**
+    * Primary 1: Xiang Li
+    * Primary 2: Gaofei Zhao
+    * Reviewer: Bobby Fink
+* **System Requirements**
+    * Primary: Dale Brauer
+    * Reviewer: Kenny Clark
 
 ### Design
-* **Stuff Here Later** 
+* **UI Sketches**
+    * Primary: Kenny Clark
+    * Reviewer: Xiang Li
+* **ERD (Crow)**
+    * Primary: Bobby Fink
+    * Reviewer: Dale Brauer
+* **Components (UML)**
+    * Primary: Dale Brauer
+    * Reviewer: Gaofei Zhao
