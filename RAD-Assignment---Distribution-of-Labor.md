@@ -29,6 +29,7 @@
 * **UI Sketches**
     * Primary: Kenny Clark
     * Reviewer: Xiang Li
+    * Reviewer: Bobby Fink
 * **ERD (Crow)**
     * Primary: Bobby Fink
     * Reviewer: Dale Brauer
