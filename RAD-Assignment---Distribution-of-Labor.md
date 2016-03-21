@@ -36,3 +36,5 @@
 * **Components (UML)**
     * Primary: Dale Brauer
     * Reviewer: Gaofei Zhao
+* **Tables**
+    * Primary: Bobby Fink
