@@ -1,7 +1,13 @@
-# Project Summary  
+##CS4320 Group 11 Wiki
+##Project: Linkedin Clone
+###Project Summary:
 Our goal is to design our own version of the social media website LinkedIn. Users register accounts that will be their professional profile. Users can make connections with other users and businesses, and can search job listings.
 
-# Team Members  
+###Table of Contents
+    1. RAD
+    2. Sprint 1
+
+###Group Members  
 Robert Fink  
 Kenny Clark  
 Dale Brauer  
