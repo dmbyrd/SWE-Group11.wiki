@@ -16,9 +16,11 @@
 ###Sprint Documentation###
 + Created GitHub wiki documentation on sprint: Kenny
 + Work aggregated from multiple google drive documents: Whole group
+
 ###Complete Setup of Azure###
 + Azure setup complete: Dale
 + Link to Apache page (proof of setup): [Apache Page](http://doesnotexityetpleaseputthisin)
+
 ###Organize GitHub Repo###
 + At this stage with not much code, we have not managed to do this other then making sure all of us can access it.
 
