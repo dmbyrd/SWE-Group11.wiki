@@ -1,7 +1,7 @@
 #Sprint 1#
 ##Meeting Location/Time##
-+ Coordinated Online
-+ Friday, Mar 25th, 2015
++ Coordinated online
++ Friday, Mar 25th, 2016
 + 3:00pm to end-of-day.
 
 ##Attendees##
@@ -26,7 +26,7 @@
 
 ###(Addon) Continue working on RAD###
 + We decided to allocate some of our time to working on the RAD a little bit before Sprint 2, in order to give ourselves more time for development during Sprint 2. 
-+ Focus on Use Cases: Gaefei
++ Focus on Use Cases: Gaofei
 + Review and fixes from group "speed-dating" feedback: Whole group
 
 ##Database##
@@ -42,7 +42,7 @@
 
 ##User Interface##
 ###Complete design of the user interface###
-+ Completed design of all (excluding the ones we are unsure of implementing by sprint 2) of the user interface (screens): Kenny, Xiang, Gaefei
++ Completed design of all (excluding the ones we are unsure of implementing by sprint 2) of the user interface (screens): Kenny, Xiang, Gaofei
 + Link to our Google Drive folder containing all of the UI screens: [Google Drive: UI Screens](https://drive.google.com/folderview?id=0B9fk23H3kvofaWZ5V21LeEhSX1U&usp=sharing)
 
 ###Complete Design of the information architecture. 
