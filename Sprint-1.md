@@ -2,7 +2,7 @@
 ##Meeting Location/Time##
 + Coordinated Online
 + Friday, Mar 25th, 2015
-+ 3:00pm to end of day.
++ 3:00pm to end-of-day.
 
 ##Attendees##
 1. Dale Brauer
@@ -14,10 +14,24 @@
 #Sprint 1 - Milestone Targets#
 ##General##
 ###Sprint Documentation###
-+ Created GitHub wiki documentation on sprint  
++ Created GitHub wiki documentation on sprint: Kenny
++ Work aggregated from multiple google drive documents: Whole group
+###Complete Setup of Azure###
++ Azure setup complete: Dale
++ Link to Apache page (proof of setup): [Apache Page](http://doesnotexityetpleaseputthisin)
+###Organize GitHub Repo###
++ At this stage with not much code, we have not managed to do this other then making sure all of us can access it.
+
 ##Database##
+###Finalize ERD###
++ Finalized ERD after speaking with other groups - Robert
+
 ###Creation DDL###
 + Created SQL file to import ERD: Robert
 + Edited SQL file to import ERD: Dale
 
-###Seed Data into 
+###Seed Data for development###
++ Data was seeded into the database: Robert
+
+##User Interface##
++ Completed design of all (excluding the ones we are unsure of implementing by sprint 2) of the user interface (screens): Kenny, Xiang, Gaefei
