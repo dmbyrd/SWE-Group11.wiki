@@ -19,7 +19,7 @@
 
 ###Complete Setup of Azure###
 + Azure setup complete: Dale
-+ Link to Apache page (proof of setup): [Apache Page](http://linkedin.td9175.com/)
++ Link: [Apache Page](http://linkedin.td9175.com/)
 
 ###Organize GitHub Repo###
 + At this stage with not much code, we have not managed to do this other then making sure all of us can access it.
