@@ -19,7 +19,7 @@
 
 ###Complete Setup of Azure###
 + Azure setup complete: Dale
-+ Link: [Apache Page](http://linkedin.td9175.com/)
++ Link to proof of setup: [Link](http://linkedin.td9175.com/)
 
 ###Organize GitHub Repo###
 + At this stage with not much code, we have not managed to do this other then making sure all of us can access it.
@@ -39,3 +39,8 @@
 ###Complete design of the user interface###
 + Completed design of all (excluding the ones we are unsure of implementing by sprint 2) of the user interface (screens): Kenny, Xiang, Gaefei
 + Link to our Google Drive folder containing all of the UI screens: [Google Drive: UI Screens](https://drive.google.com/folderview?id=0B9fk23H3kvofaWZ5V21LeEhSX1U&usp=sharing)
+
+###Complete Design of the information architecture. 
++ A system of numbering has been overlaid on top of the UI screen designs. The numbers correspond to explanations of functionality found at the bottom of the page.
+
+##Testing and Documentation##
