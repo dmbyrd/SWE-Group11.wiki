@@ -24,6 +24,11 @@
 ###Organize GitHub Repo###
 + At this stage with not much code, we have not managed to do this other then making sure all of us can access it.
 
+###(Addon) Continue working on RAD###
++ We decided to allocate some of our time to working on the RAD a little bit before Sprint 2, in order to give ourselves more time for development during Sprint 2. 
++ Focus on Use Cases - Gaefei
++ Review and fixes from group "speed-dating" feedback - Whole group
+
 ##Database##
 ###Finalize ERD###
 + Finalized ERD after speaking with other groups - Robert
@@ -44,3 +49,4 @@
 + A system of numbering has been overlaid on top of the UI screen designs. The numbers correspond to explanations of functionality found at the bottom of the page.
 
 ##Testing and Documentation##
++ In progress, - Dale
