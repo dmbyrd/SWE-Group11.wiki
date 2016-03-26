@@ -49,6 +49,7 @@
 + A system of numbering has been overlaid on top of the UI screen designs. The numbers correspond to explanations of functionality found at the bottom of the page.
 
 ##Testing and Documentation##
++ Section created: Dale
 ###User Acceptance Test Scenarios###
 + Requirement: The system must have quick response times to various user interactions.
     + The users who perform the acceptance testing will be asked to give a rating of the overall responsiveness of the system throughout the various tasks.  A rating of 3.5/5 or higher will indicate success.
