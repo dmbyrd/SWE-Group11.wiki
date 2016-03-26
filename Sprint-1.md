@@ -36,4 +36,6 @@
 + Data was seeded into the database: Robert
 
 ##User Interface##
+###Complete design of the user interface###
 + Completed design of all (excluding the ones we are unsure of implementing by sprint 2) of the user interface (screens): Kenny, Xiang, Gaefei
++ Link to our Google Drive folder containing all of the UI screens: [Google Drive: UI Screens](https://drive.google.com/folderview?id=0B9fk23H3kvofaWZ5V21LeEhSX1U&usp=sharing)
