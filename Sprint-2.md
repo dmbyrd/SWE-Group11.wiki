@@ -1,4 +1,4 @@
-#Sprint 1#
+#Sprint 2#
 ##Meeting Location/Time##
 + Location: Student Center Study Room 2200C
 + Friday, Apr 8th, 2016
