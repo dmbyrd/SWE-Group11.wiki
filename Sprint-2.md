@@ -55,7 +55,7 @@
 
 ##Documentation##
 + Link to sprint 1 information: [Sprint 1](https://github.com/dmbyrd/SWE-Group11/wiki/Sprint-1)
-+ RAD has been updated in this current version. 
++ RAD Revision: Kenny 
     + Changes include: 
         + Using a table format with priority to better manage functional requirements. 
         + Using full sentences for a section under non-functional requirements, which did not have full sentences prior.
