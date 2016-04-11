@@ -28,6 +28,8 @@
 
 ##User Interface##
 ###Stub Calls###
++ Created stub call where needed - Probably Dale
+    + Link to stub calls: 
 
 ###UI elements for Organizations###
 + Created a functional example of a few pages with working links - Gavin, Li, Dale
@@ -35,7 +37,7 @@
     + Link to functioning example: [Home Page](http://linkedin.td9175.com/SWE-Group11/home.php)
     + Special Note: This is not anything close to final, we simply wanted to showcase that we have hosted the webpages and can navigate between pages. The whole skeleton itself will be reworked, and some of the links point to pages they should not. 
 
-+ Created UI Skeletons - Gavin, Li, Robert, Dale=
++ Created UI Skeletons - Gavin, Li, Robert, Dale
     + home.php: http://linkedin.td9175.com/SWE-Group11/home.php
     + login.php: http://linkedin.td9175.com/SWE-Group11/login.php
     + index.php?id=register: http://linkedin.td9175.com/SWE-Group11/index.php?id=register
@@ -50,4 +52,15 @@
     + footer.php: http://linkedin.td9175.com/SWE-Group11/footer.php
     + blank.html: http://linkedin.td9175.com/SWE-Group11/blank.html
     + 404.html: http://linkedin.td9175.com/SWE-Group11/404.html
+
+##Documentation##
++ Link to sprint 1 information: [Sprint 1](https://github.com/dmbyrd/SWE-Group11/wiki/Sprint-1)
++ RAD has been updated in this current version. 
+    + Changes include: 
+        + Using a table format with priority to better manage functional requirements. 
+        + Using full sentences for a section under non-functional requirements, which did not have full sentences prior.
+        + Updated Glossary with a few more terms relating to LinkedIn terminology such as "connection," "post," etc.
+        + Added group number to cover page.
+        + Reworked the "project scope" section. 
+        + Other minor changes here and there.
 
