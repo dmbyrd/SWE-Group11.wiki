@@ -32,12 +32,12 @@
     + Link to stub calls: 
 
 ###UI elements for Organizations###
-+ Created a functional example of a few pages with working links - Gavin, Li, Dale
++ Created a functional example of a few pages with working links - Gaofei, Xiang, Dale
     + Link to functioning example: [Profile Page](http://linkedin.td9175.com/SWE-Group11/profile.html)
     + Link to functioning example: [Home Page](http://linkedin.td9175.com/SWE-Group11/home.php)
     + Special Note: This is not anything close to final, we simply wanted to showcase that we have hosted the webpages and can navigate between pages. The whole skeleton itself will be reworked, and some of the links point to pages they should not. 
 
-+ Created UI Skeletons - Gavin, Li, Robert, Dale
++ Created UI Skeletons - Gaofei, Xiang, Robert, Dale
     + home.php: http://linkedin.td9175.com/SWE-Group11/home.php
     + login.php: http://linkedin.td9175.com/SWE-Group11/login.php
     + index.php?id=register: http://linkedin.td9175.com/SWE-Group11/index.php?id=register
