@@ -56,7 +56,7 @@
 ##Other##
 ###Management of users / roles###
 + Login / Registration Page - Dale / Robert
-     + Link: 
+     + Link: http://linkedin.td9175.com/SWE-Group11/index.php?id=register
 
 
 ##Documentation##
