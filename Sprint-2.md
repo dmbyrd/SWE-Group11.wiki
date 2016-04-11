@@ -28,8 +28,9 @@
 
 ##User Interface##
 ###Stub Calls###
-+ Created stub call where needed - Probably Dale
-    + Link to stub calls: 
++ Created PHP stub calls document - Kenny
+    + Link to stub calls: [PHP Stub Calls](https://github.com/dmbyrd/SWE-Group11/blob/master/php/application/controllers/pages.php)
+        + Still a bit confused on this subject matter; therefor, started a discussion topic in the group project questions discussion on Canvas.
 
 ###UI elements for Organizations###
 + Created a functional example of a few pages with working links - Gaofei, Xiang, Dale
