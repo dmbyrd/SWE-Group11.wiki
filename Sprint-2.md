@@ -53,6 +53,12 @@
     + blank.html: http://linkedin.td9175.com/SWE-Group11/blank.html
     + 404.html: http://linkedin.td9175.com/SWE-Group11/404.html
 
+##Other##
+###Management of users / roles###
++ Login / Registration Page - Dale / Robert
+     + Link: 
+
+
 ##Documentation##
 + Link to sprint 1 information: [Sprint 1](https://github.com/dmbyrd/SWE-Group11/wiki/Sprint-1)
 + RAD Revision: Kenny 
