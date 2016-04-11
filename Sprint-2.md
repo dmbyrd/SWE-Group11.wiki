@@ -30,5 +30,7 @@
 ###Stub Calls###
 
 ###UI elements for Organizations###
-+ Created UI Skeletons 
++ Created UI Skeletons - Gavin, Li, Robert
++ Created a functional example of a few pages with working links - Gavin, Li
++
 
