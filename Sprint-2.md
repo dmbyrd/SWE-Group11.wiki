@@ -24,13 +24,30 @@
 ##Database##
 ###SQL Statements###
 + Created insert/update/delete queries: Robert
-+ Link to SQL statements: [SQL Queries](https://github.com/dmbyrd/SWE-Group11/blob/master/model/statements.sql)
+    + Link to SQL statements: [SQL Queries](https://github.com/dmbyrd/SWE-Group11/blob/master/model/statements.sql)
 
 ##User Interface##
 ###Stub Calls###
 
 ###UI elements for Organizations###
-+ Created UI Skeletons - Gavin, Li, Robert
-+ Created a functional example of a few pages with working links - Gavin, Li
-+
++ Created a functional example of a few pages with working links - Gavin, Li, Dale
+    + Link to functioning example: [Profile Page](http://linkedin.td9175.com/SWE-Group11/profile.html)
+    + Link to functioning example: [Home Page](http://linkedin.td9175.com/SWE-Group11/home.php)
+    + Special Note: This is not anything close to final, we simply wanted to showcase that we have hosted the webpages and can navigate between pages. The whole skeleton itself will be reworked, and some of the links point to pages they should not. 
+
++ Created UI Skeletons - Gavin, Li, Robert, Dale=
+    + home.php: http://linkedin.td9175.com/SWE-Group11/home.php
+    + login.php: http://linkedin.td9175.com/SWE-Group11/login.php
+    + index.php?id=register: http://linkedin.td9175.com/SWE-Group11/index.php?id=register
+    + pstructure.php: http://linkedin.td9175.com/SWE-Group11/pstructure.php
+    + profile.html: http://linkedin.td9175.com/SWE-Group11/profile.html
+    + profile-view.html: http://linkedin.td9175.com/SWE-Group11/profile-view.html
+    + profile-setting.html: http://linkedin.td9175.com/SWE-Group11/profile-setting.html
+    + network.html: http://linkedin.td9175.com/SWE-Group11/network.html
+    + navbar.php: http://linkedin.td9175.com/SWE-Group11/navbar.php
+    + messegecenter.html: http://linkedin.td9175.com/SWE-Group11/message%20center.html
+    + searchresult.html: http://linkedin.td9175.com/SWE-Group11/search%20result.html 
+    + footer.php: http://linkedin.td9175.com/SWE-Group11/footer.php
+    + blank.html: http://linkedin.td9175.com/SWE-Group11/blank.html
+    + 404.html: http://linkedin.td9175.com/SWE-Group11/404.html
 
