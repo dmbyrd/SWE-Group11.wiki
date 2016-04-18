@@ -7,6 +7,7 @@ Our goal is to design our own version of the social media website LinkedIn. User
 1. [Requirements Analysis and Design Document](https://github.com/dmbyrd/SWE-Group11/wiki/Requirments-Analysis-and-Design)
 2. [Sprint 1](https://github.com/dmbyrd/SWE-Group11/wiki/Sprint-1)
 3. [Sprint 2](https://github.com/dmbyrd/SWE-Group11/wiki/Sprint-2)
+4. [Sprint 3](https://github.com/dmbyrd/SWE-Group11/wiki/Sprint-3)
 
 ###Group Members  
 Robert Fink  
