@@ -26,28 +26,36 @@
 + Links to previous documentation:
     + [Sprint 1](https://github.com/dmbyrd/SWE-Group11/wiki/Sprint-1)
     + [Sprint 2](https://github.com/dmbyrd/SWE-Group11/wiki/Sprint-2)
-+ Link to working application: Insert link here
-+ Extra instructions to using the application
-    1. Step 1
-    2. Step 2
-    3. Step 3
-    4. Step 4
++ Link to working application: http://linkedin.td9175.com/ 
++ Instructions for walk through:
+    1. You may go to top right corner of the Navbar to login.
+    2. Login using: username: dale@td9175.com password: over9000
+    3. You'll be shown the profile page of this user.
+    4. You may explore the drop down under the username: currently messages is not implemented, and My Network page isn't fully functional.
+    5. You may then logout from the same drop down menu in the top right corner.
+    6. You may click on register in the top right corner.
+    7. Create your own account with the system. (Currently organization's registration is not implemented)
+    8. You'll be then redirected to your profile page; however, we're currently running into trouble with the bit that is meant to put the registered data into SWE.Person. Your account will still be created, and the password will be hashed.
+    9. You may logout of the system.  
 
 ##User Interface##
 ###Cleaning and Refining Design###
 + Segregated UI Skeletons to a folder out of the root directory.
 + My Network Page redone in more of the finalized style: Kenny
+    + Github Link: [My Network](https://github.com/dmbyrd/SWE-Group11/blob/master/mynetwork.html)
 + Landing Page remade utilizing Bootstrap: Gaofei, Li
+    + Github Link: [Landing Page](https://github.com/dmbyrd/SWE-Group11/blob/master/landing_page.css)
 + Profile Page redone in more of a finalized style: Dale
+    + Github Link: [Profile Page](https://github.com/dmbyrd/SWE-Group11/blob/master/profile.php)
 
 ###UI Mock-Ups ###
-+ Already created as digital since Sprint 1. 
++ Already created as digital layouts since Sprint 1.
 
 ###Building the UI###
 + 3 Working Views:
-    + Registration Maybe?: Insert Link here
-    + Login: Insert link here
-    + My Network: Insert link here
+    + Registration Maybe: http://linkedin.td9175.com/SWE-Group11/index.php?id=register
+    + Login: http://linkedin.td9175.com/SWE-Group11/index.php?id=login-form
+    + Profile Page: http://linkedin.td9175.com/SWE-Group11/index.php?id=profile
 
 ##Other##
 ###Backend support###
