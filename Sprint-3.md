@@ -55,9 +55,19 @@
         + Or it was to complicated to figure out which developers exclusively worked on it, since everyone contributed in some form or way to an element.
  
 ###Data Visualization###
-+ What would we like to visualize: 
-+ Tools we would like to use to visualize the data: (D3.js)[https://d3js.org/]
-+ Fill out more later
++ What would we like to visualize: How many users have registered over time.
+     + Some organization like to present their users or maybe some of their more "advanced users" with data on daily usage of their application. For example, Steam, an entertainment platform geared more towards video games, provides data visualization on: users on Steam over time, users on a certain game over time, users active in a game's market, users active on the forums, etc. In their case this helps the application prove to its users (and possibly investors) that it's a valued system by showing just how many users are on the platform.
+     + For our system we can't really imagine showing usage data since there just wont be much, and instead we'd like to present a graph of the number of new registered users over time. This can be shown in two ways:
+         + 1st: We can present the total amount of registered users; hence, showing a constant growing chart. (Something a PR team could show just how well our application is doing, without getting into much detail.) We would most likely pursue this one. 
+         + 2nd: We can present the amount of users who are registering per day; hence, showing a more "teeth" like pattern for registrations, and while this could show growth, it would also show dips on certain days when no new users would sign up.
++ Tools we would like to use to visualize the data: 
+     + (D3.js)[https://d3js.org/]
+         + We've had some experience using these in past assignments.
+         + We believe, that Justin is a fan of D3.js; thus, if he is, then his office hours will be a great resource to get any help if we can't find a solution to a problem on the web.
+     + Systemgraph
++ Method on getting the data:
+     + Our system keeps a timestamp attached to user when they register. We hope to easily just pull those timestamps from all of the users, and simply count and organize them into days on the visualization.
+         + We don't how scalable this is, if the system has to run through all of our users constantly, maybe we can figure out some way to store these values somewhere, and then simply add the new data to them as users continue to register; however, that is not a priority.  
 
 ##Testing##
 ###Revisit Testing Documentation###
