@@ -61,7 +61,7 @@
          + 1st: We can present the total amount of registered users; hence, showing a constant growing chart. (Something a PR team could show just how well our application is doing, without getting into much detail.) We would most likely pursue this one. 
          + 2nd: We can present the amount of users who are registering per day; hence, showing a more "teeth" like pattern for registrations, and while this could show growth, it would also show dips on certain days when no new users would sign up.
 + Tools we would like to use to visualize the data: 
-     + (D3.js)[https://d3js.org/]
+     + [D3.js](https://d3js.org/)
          + We've had some experience using these in past assignments.
          + We believe, that Justin is a fan of D3.js; thus, if he is, then his office hours will be a great resource to get any help if we can't find a solution to a problem on the web.
      + Systemgraph
