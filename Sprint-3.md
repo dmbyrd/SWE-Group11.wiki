@@ -64,17 +64,18 @@
      + [D3.js](https://d3js.org/)
          + We've had some experience using these in past assignments.
          + We believe, that Justin is a fan of D3.js; thus, if he is, then his office hours will be a great resource to get any help if we can't find a solution to a problem on the web.
-     + Systemgraph
 + Method on getting the data:
      + Our system keeps a timestamp attached to user when they register. We hope to easily just pull those timestamps from all of the users, and simply count and organize them into days on the visualization.
          + We don't how scalable this is, if the system has to run through all of our users constantly, maybe we can figure out some way to store these values somewhere, and then simply add the new data to them as users continue to register; however, that is not a priority.  
 
 ##Testing##
 ###Revisit Testing Documentation###
-+ Minor clean ups of Sprint 1 Testing Documentation: 
++ Minor clean ups of Sprint 1 Testing Documentation
 
 ###Edge Cases###
 + Examples of Edge Cases for our application:
-    + Insert edge case here
+    + Screen Resolution: Our system uses the Bootstrap framework, which means we'll be utilizing the resizabilty features of the framework; therfor, allowing our webpages to resize to different screen sizes. Our edge case for this applies to the "breaking point" between the different resolutions, and how they look on displays smaller then the "xs" size or larger than the "lg" size. Our UI developers have already been simply resizing their browser windows while creating pages, in order to make sure the page elements resize properly; however, we should probably begin to use an application like [ScreenFly](http://quirktools.com/screenfly/) to test our webpages on established screen sizes.
+        + However, from prior experience with ScreenFly, certain devices such as the iPhone4S still have quirks when switching the screen from landscape to portrait, which were not picked up by ScreenFly; however this may have been patched. 
+        + This is important to test, since it's such a large part of usability. For example: on a screen larger than the "lg" - 1200px, would the page become too small to properly read, or on a screen too small a certain functionality may be offscreen if it's not properly resized.  
     + Insert edge case here
     + Insert edge case here
