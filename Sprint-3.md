@@ -61,5 +61,10 @@
 
 ##Testing##
 ###Revisit Testing Documentation###
-+ Minor clean ups
++ Minor clean ups of Sprint 1 Testing Documentation: 
 
+###Edge Cases###
++ Examples of Edge Cases for our application:
+    + Insert edge case here
+    + Insert edge case here
+    + Insert edge case here
