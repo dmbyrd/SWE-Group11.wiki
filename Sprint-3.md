@@ -54,3 +54,12 @@
         + It was such a minor addition/change that giving credit seemed arbitrary.
         + Or it was to complicated to figure out which developers exclusively worked on it, since everyone contributed in some form or way to an element.
  
+###Data Visualization###
++ What would we like to visualize: 
++ Tools we would like to use to visualize the data: (D3.js)[https://d3js.org/]
++ Fill out more later
+
+##Testing##
+###Revisit Testing Documentation###
++ Minor clean ups
+
