@@ -32,9 +32,10 @@
 
 ##User Interface##
 ###Completed Views###
-1. Login page:
+1. Login page: [http://linkedin.td9175.com/SWE-Group11/index.php?id=login-form](http://linkedin.td9175.com/SWE-Group11/index.php?id=login-form) or you may simply use the navbar login on most pages. 
     + Please use the username: dale@td9175.com password: over9000 
-2. Registration page:
+2. Registration page: [http://linkedin.td9175.com/SWE-Group11/index.php?id=reg-choose](http://linkedin.td9175.com/SWE-Group11/index.php?id=reg-choose)
+    + At this moment please do not use the organization registration. 
     + Allows registration; however, sometimes throws the user back out onto the homepage, requiring the user to login again (We're looking into why this is happening). 
 3. Profile page: [http://linkedin.td9175.com/SWE-Group11/index.php?id=profile](http://linkedin.td9175.com/SWE-Group11/index.php?id=profile)
 4. Search results page: [http://linkedin.td9175.com/SWE-Group11/index.php?id=searchResults](http://linkedin.td9175.com/SWE-Group11/index.php?id=searchResults)
@@ -53,14 +54,17 @@
 
 ##Other##
 ###Application is Web Accessible###
-+ Here is the link to our application: [linkedin.td9175.com](linkedin.td9175.com)
++ Here is the link to our application: [http://linkedin.td9175.com/](http://linkedin.td9175.com/)
 
 ###Data Visualization###
 + Write about this tomorrow Kenny
 
 ##Testing##
 ###Internal Testing###
-+ We continue to test our application as we continue to develop it. We're constantly running into small bugs here and there, especially when dealing with our PHP functions. 
++ We continue to test our application as we continue to develop it. We're constantly running into small bugs here and there, especially when dealing with our PHP functions. Some of these are:
+    + Random registration page throwback after registration instead of automatic login.
+    + Wrong input into registration page under organization throws the user onto a registration page with no formatting.
+    + There are more; however, we're doing our best to try to fix them prior to our presentation.  
 
 ###External Testing###
 + We have not yet asked anyone outside of our group to test our application. We believe we'll do this closer to our presentation date. 
@@ -68,3 +72,6 @@
 ##Documentation##
 ###Readme###
 + Updated the GitHub readme - Kenny
+    + Link to `Readme.md`: [Click Here](https://github.com/dmbyrd/SWE-Group11/blob/master/README.md)
+    + Have not completed the *License* section, because we're unsure of what to put into that section. 
+    + This will be attached to our documentation after the Sprint 4 section. 
