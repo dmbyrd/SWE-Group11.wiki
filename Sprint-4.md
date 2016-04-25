@@ -28,7 +28,7 @@
 ##General##
 ###Sprint Documentation###
 + Continued to combine Sprint documentation + RAD.
-+ Continued to update Table of Contents.
++ Continued to update Table of Contents both on the Wiki and the documentation.
 
 ##User Interface##
 ###Completed Views###
@@ -36,17 +36,19 @@
 2. Registration
 3. Profile
 4. My Network Maybe?
-
+    + Note: We will continue to work on these views until our presentation, and we're required that they are more functional than those showcased by groups who present earlier than ours. 
 
 ###Continued UI Work###
 + About page - Gaofei, Li
 + Registration page redesign - Dale
 + Edit Profile page - Goafei, Li
 + Messanger/Chat page - Robert
++ Search - Robert
++ Navbar tweaks - Dale
 
 ##Other##
 ###Application is Web Accessible###
-+ Here is the link to our application: linkedin.td9175.com
++ Here is the link to our application: [linkedin.td9175.com](linkedin.td9175.com)
 
 ###Data Visualization###
 + Write about this tomorrow Kenny
