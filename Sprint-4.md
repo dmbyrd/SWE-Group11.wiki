@@ -32,11 +32,16 @@
 
 ##User Interface##
 ###Completed Views###
-1. Login 
-2. Registration
-3. Profile
-4. My Network Maybe?
-    + Note: We will continue to work on these views until our presentation, and we're required that they are more functional than those showcased by groups who present earlier than ours. 
+1. Login page:
+    + Please use the username: dale@td9175.com password: over9000 
+2. Registration page:
+    + Allows registration; however, sometimes throws the user back out onto the homepage, requiring the user to login again (We're looking into why this is happening). 
+3. Profile page: [http://linkedin.td9175.com/SWE-Group11/index.php?id=profile](http://linkedin.td9175.com/SWE-Group11/index.php?id=profile)
+4. Search results page: [http://linkedin.td9175.com/SWE-Group11/index.php?id=searchResults](http://linkedin.td9175.com/SWE-Group11/index.php?id=searchResults)
+    + This is a search results page for the name Brian, feel free to search for other names (searches only by first name at the current moment)
+    + User must be logged in to search, otherwise the search bar disappears from the navbar; and following the link requires a login. 
+    
++ Note: We will continue to work on these views until our presentation, and we're required that they are more functional than those showcased by groups who present earlier than ours. 
 
 ###Continued UI Work###
 + About page - Gaofei, Li
