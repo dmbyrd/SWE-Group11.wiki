@@ -4,6 +4,13 @@
 + Friday, Apr 8th, 2016
 + 3:00pm to 7:00pm
 
+##Attendees##
+1. Dale Brauer
+2. Gaofei Zhao
+3. Kenny Clark
+4. Robert Fink
+5. Xiang Li
+
 ##Meeting 2: Location/Time##
 + Location: Engineering Building (Room Across from Library)
 + Sunday, Apr 10th, 2016
