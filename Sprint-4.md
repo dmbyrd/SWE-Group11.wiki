@@ -38,26 +38,26 @@
 4. My Network Maybe?
 
 
-###Continued Work###
+###Continued UI Work###
 + About page - Gaofei, Li
-+ Registration redesign - Dale
-+ Profile Page Edit - Goafei, Li
-+ Messanger/Chat - Robert
-+ 
-
++ Registration page redesign - Dale
++ Edit Profile page - Goafei, Li
++ Messanger/Chat page - Robert
 
 ##Other##
 ###Application is Web Accessible###
-Here is the link to our application: linkedin.td9175.com
++ Here is the link to our application: linkedin.td9175.com
 
 ###Data Visualization###
-Write about this tomorrow Kenny
++ Write about this tomorrow Kenny
 
 ##Testing##
 ###Internal Testing###
-We continue to test our application as we continue to develop it. We're constantly running into small bugs here and there, especially when dealing with our PHP functions. 
++ We continue to test our application as we continue to develop it. We're constantly running into small bugs here and there, especially when dealing with our PHP functions. 
 
 ###External Testing###
-We have not yet asked anyone outside of our group to test our application. We believe we'll do this closer to our presentation date. 
++ We have not yet asked anyone outside of our group to test our application. We believe we'll do this closer to our presentation date. 
 
 ##Documentation##
+###Readme###
++ Updated the GitHub readme - Kenny
