@@ -9,7 +9,7 @@ Our goal is to design our own version of the social media website LinkedIn. User
 3. [Sprint 2](https://github.com/dmbyrd/SWE-Group11/wiki/Sprint-2)
 4. [Sprint 3](https://github.com/dmbyrd/SWE-Group11/wiki/Sprint-3)
 5. [Sprint 4](https://github.com/dmbyrd/SWE-Group11/wiki/Sprint-4)
-6. [Post Sprint 4](insert link later)
+6. [Sprint 5](https://github.com/dmbyrd/SWE-Group11/wiki/Sprint-5)
 7. [Readme](https://github.com/dmbyrd/SWE-Group11/blob/master/README.md)
 
 ###Group Members  
