@@ -29,8 +29,8 @@
 + Here is the link to our application: [http://linkedin.td9175.com/](http://linkedin.td9175.com/)
 
 ###Data Visualization###
-+ Implemented data visualization on a separate page: 
-    + Link: INSERT LINK HERE LATER
++ Implemented data visualization on the "My Network" page: 
+    + Link: [https://linkedin.td9175.com/SWE-Group11/index.php?id=mynetwork](https://linkedin.td9175.com/SWE-Group11/index.php?id=mynetwork)
 
 ##Testing##
 ###Internal Testing###
@@ -44,9 +44,9 @@
 
 ##Documentation##
 ###Readme###
-+ Updated the GitHub readme - Kenny
++ Updated the GitHub readme 
     + Link to `README.md`: [Click Here](https://github.com/dmbyrd/SWE-Group11/blob/master/README.md)
-    + Adding a deployment section - Dale
+    + Adding a deployment section 
     + This will be attached to our documentation after the Sprint 5 section.
 + Finalized the ERD + Sprint Documentation.
     + Moved README down from sprint 4 to below sprint 5 on the documentation
