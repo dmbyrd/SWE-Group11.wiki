@@ -31,7 +31,6 @@
 ###Data Visualization###
 + Implemented data visualization on a separate page: 
     + Link: INSERT LINK HERE LATER
-    + Description: We chose to change our data visualization from the previously discussed one. Instead we chose to focus on "user activity" over time, by focusing on communication via the messenger as our "activity" monitor. 
 
 ##Testing##
 ###Internal Testing###
