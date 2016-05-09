@@ -18,11 +18,11 @@
 + Continued to combine all Sprint documentation + RAD into single document.
 + Continued to update Table of Contents both on the Wiki and the documentation.
      + Added a Sprint 5 section to the wiki.
-     + Finalized Wiki
+     + Finalized Wiki on GitHub
 
 ##User Interface##
 ###Continued UI Work###
-+ INSERT UI WORK HERE
++ Fixed up some of the issues we had shown during the presentation such as the UI mess on the registration page, and updated the UI on the messenger page. 
 
 ##Other##
 ###Application is Web Accessible###
@@ -31,7 +31,7 @@
 ###Data Visualization###
 + Implemented data visualization on a separate page: 
     + Link: INSERT LINK HERE LATER
-    + Description INSERT DESCRIPTION HERE
+    + Description: We chose to change our data visualization from the previously discussed one. Instead we chose to focus on "user activity" over time, by focusing on communication via the messenger as our "activity" monitor. 
 
 ##Testing##
 ###Internal Testing###
@@ -40,7 +40,8 @@
 
 ###External Testing###
 + We did not get a chance to test our system with someone outside of the class; hence, we did not test it out with anyone outside of CS/IT.
-    + We understand that CS/IT students, especially those who are working on projects similar to ours were not a good testing option, especially if this was a system that would be implemented into the real world, then we need to make sure to test it with many potential users who are simply less "tech-savvy" due to age, exposure to technology, interest, etc.   
+    + We understand that CS/IT students, especially those who are working on projects similar to ours were not the best individuals to test our application. 
+    + If this application would be implemented into the real world, then we would need to make sure to test it with many potential users as possible including different age groups, less "tech-savvy" people, etc. 
 
 ##Documentation##
 ###Readme###
@@ -49,5 +50,24 @@
     + Adding a deployment section - Dale
     + This will be attached to our documentation after the Sprint 5 section.
 + Finalized the ERD + Sprint Documentation.
-    + Minor changes such as 
+    + Moved README down from sprint 4 to below sprint 5. 
+
+###What remains to be done?###
++ CSS cleanup/retooling
+    + We still have a lot of CSS cleaning up to do. Pages such as messenger still need to be better put together, so that elements do not overlap each other, get cut off, etc. 
+    + If this project would continue on, we would like to create our own theme for the application, instead of using the default bootstrap theme.
++ Profile picture uploads
+    + I believe like many other groups we struggled to implement a picture upload system. If we would have had more time, and had a larger scope for the project, this would be something that we would have really liked to implement. 
+
+###Reflection###
++ Group work
+    + Each member working to their strengths was the biggest boost for our group.
+        + This allowed us to easily divide work for each sprint, and allowed us to be held accountable for our own sections. 
+        + This division based on strengths wasn't always the best method, especially when it came to debugging code. For example someone working on the UI in some cases could not easily figure out what the other developer had done in PHP and and vice versa. 
++ Meetings
+    + Meeting twice a week for each sprint worked out well for us.
+        + In a perfect world, it would have been great to have short face-to-face meetings around a few more times in the week; however, as with everyone else we're all busy with work and other classes.
++ GitHub
+    + Reflecting back on GitHub, we believe taking more time to learn how to use GitHub would have helped us in the long run; however, nearing the end of Sprint 4 we began to use GitHub a lot "better" as we discovered the usefulness of issues, rollback, became more accustomed to quickly responding to merge requests, and by the end we even began to start using some of the jargon surrounding GitHub. 
+
 
