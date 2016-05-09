@@ -49,7 +49,7 @@
     + Adding a deployment section - Dale
     + This will be attached to our documentation after the Sprint 5 section.
 + Finalized the ERD + Sprint Documentation.
-    + Moved README down from sprint 4 to below sprint 5. 
+    + Moved README down from sprint 4 to below sprint 5 on the documentation
 
 ###What remains to be done?###
 + CSS cleanup/retooling
