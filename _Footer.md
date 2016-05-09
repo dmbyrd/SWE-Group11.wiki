@@ -1,1 +1,1 @@
-**Software Engineering Final Group Project - Group 11** University of Missouri - Columbia
+**CS4320 Final Project - Group 11** University of Missouri - Columbia
