@@ -27,6 +27,9 @@
 ##Other##
 ###Application is Web Accessible###
 + Here is the link to our application: [http://linkedin.td9175.com/](http://linkedin.td9175.com/)
++ If you do not wish to register a new account feel free to use:
+     + username: bigkenny15@yahoo.com
+     + password: test
 
 ###Data Visualization###
 + Implemented data visualization on the "My Network" page: 
