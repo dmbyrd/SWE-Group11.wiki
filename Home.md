@@ -1,7 +1,7 @@
 ##CS4320 Group 11 Wiki
 ##Project: Linkedin Clone
 ###Project Summary:
-Our goal is to design our own version of the social media website LinkedIn. Users register accounts that will be their professional profile. Users can search for and make connections with other users.
+Our goal is to design our own version of the social media website LinkedIn. The application is meant to be at a prototype stage, and not in its completed released state. Users register accounts that will be their professional profile. Users can search for and make connections with other users. Users will be able to message each other. For more information please view the [Readme](https://github.com/dmbyrd/SWE-Group11/blob/master/README.md)
 
 ###Table of Contents
 1. [Requirements Analysis and Design Document](#)
