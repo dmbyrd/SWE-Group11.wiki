@@ -57,7 +57,7 @@
     + We still have a lot of CSS cleaning up to do. Pages such as messenger still need to be better put together, so that elements do not overlap each other, get cut off, etc. 
     + If this project would continue on, we would like to create our own theme for the application, instead of using the default bootstrap theme.
 + Profile picture uploads
-    + I believe like many other groups we struggled to implement a picture upload system. If we would have had more time, and had a larger scope for the project, this would be something that we would have really liked to implement. 
+    + Like many of the other groups we struggled to implement a picture upload system. If we would have had more time, and had a larger scope for the project, this would be something that we would have really liked to implement. 
 
 ###Reflection###
 + Group work
